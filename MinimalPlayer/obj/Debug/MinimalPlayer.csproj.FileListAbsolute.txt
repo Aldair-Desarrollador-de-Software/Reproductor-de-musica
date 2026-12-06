@@ -1,0 +1,9 @@
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\obj\Debug\MinimalPlayer.csprojResolveAssemblyReference.cache
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\bin\Debug\MinimalPlayer.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\bin\Debug\MinimalPlayer.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\bin\Debug\NAudio.dll
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\bin\Debug\NAudio.xml
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\obj\Debug\MinimalPlayer.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\obj\Debug\MinimalPlayer.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\obj\Debug\MinimalPlayer.MainForm.resources
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\MinimalPlayer\obj\Debug\MinimalPlayer.csproj.GenerateResource.Cache

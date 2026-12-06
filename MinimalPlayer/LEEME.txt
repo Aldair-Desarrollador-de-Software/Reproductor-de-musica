@@ -1,0 +1,25 @@
+MINIMAL PLAYER - Reproductor de musica minimalista (C# / Windows Forms)
+=======================================================================
+
+REQUISITOS
+- Visual Studio 2012 (.NET Framework 4.5)
+- Extension "NuGet Package Manager" (Herramientas > Extensiones y actualizaciones)
+
+COMO COMPILARLO
+1. Abre MinimalPlayer.csproj en Visual Studio 2012.
+2. Menu Herramientas > Administrador de paquetes de biblioteca > Consola del Administrador de paquetes y ejecuta:
+       Install-Package NAudio -Version 1.8.5
+   (o clic derecho en la solucion > "Administrar paquetes NuGet" > buscar NAudio 1.8.5)
+3. Presiona F5.
+
+COMO SE USA
+- Arrastra archivos o carpetas a la ventana, o usa "+ Archivos" / "+ Carpeta".
+- Doble clic en una cancion de la lista para reproducirla. Tecla Supr para quitarla.
+- Clic o arrastre en la barra para adelantar/retroceder; barra VOL para el volumen.
+- Botones: anterior, reproducir/pausa, siguiente, aleatorio y repetir lista.
+- Atajos: Espacio = play/pausa | Izq/Der = -5s/+5s | Arriba/Abajo = volumen | N / P = siguiente / anterior
+
+FORMATOS
+MP3, WAV, AIFF, WMA, AAC, M4A, MP4, AC3, AMR, 3GP, MP2 y, segun la version de Windows
+(via Media Foundation): FLAC y OGG/Opus funcionan de forma nativa en Windows 10 o superior.
+En Windows 7/8, para FLAC/OGG agrega los paquetes NuGet NAudio.Flac y NAudio.Vorbis.
